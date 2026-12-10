@@ -66,7 +66,7 @@ export function useSpeaker() {
                     if (stoppedRef.current) break
                     await speakWithExpo(item.text)
                 }
-                if (playerRef.current) playerRef.current = null
+                playerRef.current = null
             }
         } finally {
             drainingRef.current = false
